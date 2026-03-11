@@ -1,0 +1,22 @@
+[
+    {
+        "nome": "KLINT",
+        "idade": "18",
+        "curso": "Biologia"
+    },
+    {
+        "nome": "Nicoly",
+        "idade": "17",
+        "curso": "TI"
+    },
+    {
+        "nome": "KLINT",
+        "idade": "17",
+        "curso": "TI"
+    },
+    {
+        "nome": "NICOLY",
+        "idade": "18",
+        "curso": "Med. Veterinaria"
+    }
+]
