@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>Buscar País</title>
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
 

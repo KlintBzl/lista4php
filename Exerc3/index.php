@@ -60,6 +60,7 @@ if (file_exists($arquivo)) {
 <head>
 <meta charset="UTF-8">
 <title>Lista de Alunos</title>
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
 

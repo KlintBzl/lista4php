@@ -1,3 +1,9 @@
+<style>
+    body{
+        background-color: aliceblue;
+    }
+</style>
+
 <?php
 
 $url = "https://jsonplaceholder.typicode.com/users";
